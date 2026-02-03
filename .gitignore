@@ -1,0 +1,39 @@
+# Built artifacts
+bin
+gen
+out
+build/
+.gradle/
+app/build/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.settings
+.classpath
+.factorypath
+
+# Local configuration
+local.properties
+.DS_Store
+
+# Android Studio / IntelliJ
+*.jks
+*.keystore
+google-services.json
+
+# Log files
+*.log
+
+# Captures
+captures/
+
+# External Native Build
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
